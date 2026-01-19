@@ -41,20 +41,6 @@ All generated plots are saved in the **`outputs/`** folder.
 - Certain departments underperform – requires promotions  
 - Forecast helps inventory planning and stock optimization
 
-## Project Structure
-
-Sales_Forecasting_Project/
-├── data/
-│ └── sales_data.csv
-├── notebook/
-│ └── sales_forecasting.ipynb
-├── outputs/
-│ ├── trend_plot.png
-│ ├── seasonality_plot.png
-│ └── forecast_plot.png
-├── README.md
-└── requirements.txt
-
 ## Skills Learned
 - Time Series Forecasting
 - Prophet Model
